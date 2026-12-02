@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ระบบแอดมิน | GUSTO Italian Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css?v=gusto-warm-theme-20261202">
+</head>
+<body>
+<header class="site-header admin-header">
+  <a class="brand" href="../index.html" aria-label="GUSTO หน้าแรก"><span>G</span>USTO<span class="brand-dot">.</span></a>
+  <span class="admin-header-label">ระบบจัดการร้าน</span>
+  <a class="text-link" href="../index.html">กลับไปหน้าเว็บไซต์</a>
+</header>
+<main class="admin-main">
+  <section class="admin-login form-card" id="adminLoginPanel">
+    <p class="eyebrow">AREA RISERVATA</p>
+    <h1>เข้าสู่ระบบแอดมิน</h1>
+    <p class="admin-muted">เข้าสู่ระบบเพื่อจัดการคำสั่งซื้อของร้าน GUSTO</p>
+    <form id="adminLoginForm">
+      <label>PIN แอดมิน (ตัวเลข 8-32 หลัก)<input name="pin" type="password" inputmode="numeric" pattern="[0-9]{8,32}" autocomplete="current-password" minlength="8" maxlength="32" required></label>
+      <small class="admin-muted">ใช้ PIN ที่ตั้งไว้ ระบบจะพักการเข้าสู่ระบบชั่วคราวเมื่อกรอกรหัสผิดหลายครั้ง</small>
+      <button class="btn primary full" type="submit">เข้าสู่ระบบ</button>
+    </form>
+    <p class="form-message" id="adminLoginMessage" aria-live="polite"></p>
+    <p class="admin-setup-link" id="adminSetupLink" hidden>ยังไม่มีบัญชีแอดมิน? <a class="text-link" href="setup.html">ตั้งค่าบัญชีแอดมินครั้งแรก</a></p>
+    <p class="admin-setup-link" id="adminResetLink" hidden>ลืม PIN? <a class="text-link" href="reset.html">รีเซ็ต PIN แอดมิน</a></p>
+  </section>
+
+  <section class="admin-dashboard" id="adminDashboard" hidden>
+    <div class="admin-dashboard-heading">
+      <div><p class="eyebrow">PANORAMICA</p><h1>จัดการคำสั่งซื้อ</h1><p class="admin-muted" id="adminWelcome"></p></div>
+      <button class="btn secondary" id="adminLogoutButton" type="button">ออกจากระบบ</button>
+    </div>
+    <p class="form-message" id="adminDashboardMessage" aria-live="polite"></p>
+    <div class="admin-stats" id="adminStats" aria-label="สรุปสถานะคำสั่งซื้อ"></div>
+    <section class="admin-orders-panel">
+      <div class="admin-orders-heading"><div><p class="eyebrow">ORDINI RECENTI</p><h2>คำสั่งซื้อล่าสุด</h2></div><button class="btn secondary" id="refreshOrdersButton" type="button">รีเฟรชรายการ</button></div>
+      <div class="admin-order-filters" aria-label="ค้นหาและกรองคำสั่งซื้อ">
+        <label for="adminOrderSearch">ค้นหารหัสออเดอร์ ชื่อลูกค้า หรือเบอร์โทร<input id="adminOrderSearch" type="search" autocomplete="off" placeholder="พิมพ์คำค้นหา"></label>
+        <label for="adminOrderStatusFilter">สถานะ
+          <select id="adminOrderStatusFilter">
+            <option value="">ทุกสถานะ</option>
+            <option value="received">รับคำสั่งซื้อแล้ว</option>
+            <option value="preparing">กำลังเตรียมอาหาร</option>
+            <option value="delivering">กำลังจัดส่ง</option>
+            <option value="completed">จัดส่งสำเร็จ</option>
+          </select>
+        </label>
+        <label for="adminOrderDateFilter">วันที่สั่งซื้อ<input id="adminOrderDateFilter" type="date"></label>
+        <button class="btn secondary" id="clearAdminOrderFilters" type="button">ล้างตัวกรอง</button>
+      </div>
+      <p class="admin-order-filter-summary" id="adminOrderFilterSummary"></p>
+      <div class="admin-table-wrap">
+        <table class="admin-orders-table">
+          <thead><tr><th>รหัส / วันที่</th><th>ลูกค้า</th><th>ยอดรวม</th><th>สถานะ</th><th>จัดการ</th></tr></thead>
+          <tbody id="adminOrdersBody"><tr><td colspan="5">กำลังโหลดรายการ...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+</main>
+<footer><a class="brand" href="../index.html"><span>G</span>USTO<span class="brand-dot">.</span></a><p>ระบบจัดการร้าน GUSTO Italian Kitchen</p><small>© 2026 GUSTO Italian Kitchen</small></footer>
+<script src="admin.js?v=admin-dashboard-tools-20261130"></script>
+</body>
+</html>

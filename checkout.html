@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="กรอกข้อมูลจัดส่งและยืนยันคำสั่งซื้ออาหารจาก GUSTO Italian Kitchen">
+  <title>ชำระเงินและจัดส่ง | GUSTO Italian Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=gusto-warm-theme-20261202">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="GUSTO หน้าแรก"><span>G</span>USTO<span class="brand-dot">.</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="mainNav">☰</button>
+  <nav id="mainNav" aria-label="เมนูหลัก"><a href="index.html">หน้าแรก</a><a href="about.html">เกี่ยวกับเรา</a><a href="menu.html">เมนูอาหาร</a><a href="popular.html">เมนูยอดนิยม</a><a href="promotion.html">โปรโมชั่น</a><a href="gallery.html">แกลเลอรี</a><a href="contact.html">ติดต่อเรา</a><details class="nav-more"><summary>เพิ่มเติม</summary><div class="nav-more-links"><a href="order.html">วิธีสั่งอาหาร</a><a href="cart.html">ตะกร้าสินค้า</a><a href="checkout.html">ชำระเงิน</a><a href="reservation.html">จองโต๊ะ</a><a href="tracking.html">ติดตามคำสั่งซื้อ</a><a href="faq.html">คำถามที่พบบ่อย</a><a href="login.html">สมาชิก</a><a href="admin/index.html">ระบบแอดมิน</a></div></details></nav>
+  <div class="header-actions"><a class="search-button" href="menu.html#menuSearch" aria-label="ค้นหาเมนู">⌕</a><a class="cart-button" href="cart.html" aria-label="ตะกร้าสินค้า">ตะกร้า <b id="cartCount">0</b></a><a class="login-link" href="login.html#register">สมัครสมาชิก/เข้าสู่ระบบ</a></div>
+</header>
+<main>
+  <section class="section checkout-area">
+    <p class="eyebrow">CHECKOUT</p><h1>ข้อมูลสำหรับจัดส่ง</h1>
+    <p>ตรวจสอบรายการใน <a class="text-link" href="cart.html">ตะกร้าสินค้า</a> ก่อนยืนยันคำสั่งซื้อ</p>
+    <img class="wide-page-photo checkout-photo" src="assets/images/pasta-pesto.jpg" alt="พาสต้าเพสโต้ปรุงสดจากครัว GUSTO" loading="lazy" onerror="this.onerror=null;this.src='assets/images/food-placeholder.jpg'">
+    <p class="account-note checkout-auth-notice" id="checkoutAuthNotice" hidden>กรุณา<a class="text-link" href="login.html">เข้าสู่ระบบ</a>ก่อนยืนยันคำสั่งซื้อ เพื่อบันทึกออเดอร์ไว้ในประวัติของคุณ</p>
+    <form id="checkoutForm" class="form-card" aria-label="แบบฟอร์มข้อมูลจัดส่ง">
+      <label>ชื่อผู้รับ<input name="customer" autocomplete="name" required placeholder="ชื่อ-นามสกุล"></label>
+      <label>เบอร์โทรศัพท์<input name="phone" autocomplete="tel" required type="tel" pattern="[+]?[0-9]{8,12}" placeholder="0812345678"></label>
+      <label>ที่อยู่จัดส่ง<textarea name="address" autocomplete="street-address" required rows="3" placeholder="บ้านเลขที่ ถนน ตำบล อำเภอ จังหวัด"></textarea></label>
+      <label>วิธีชำระเงิน<select name="payment" required><option value="ชำระเงินปลายทาง">ชำระเงินปลายทาง</option><option value="โอนเงินผ่านธนาคาร">โอนเงินผ่านธนาคาร</option></select></label>
+      <div class="bank-transfer-payment" id="bankTransferPayment" hidden>
+        <p><strong>สแกน QR เพื่อชำระเงินผ่านธนาคาร</strong></p>
+        <img class="bank-transfer-qr" src="assets/images/bank-transfer-qr.png" alt="QR Code สำหรับชำระเงินผ่านธนาคาร">
+      </div>
+      <button class="btn primary" type="submit" aria-label="ยืนยันคำสั่งซื้อ">ยืนยันคำสั่งซื้อ</button><p class="form-message" id="checkoutMessage" aria-live="polite"></p>
+    </form>
+    <div class="form-card order-confirmation" id="orderConfirmation" hidden aria-live="polite"></div>
+  </section>
+</main>
+<footer><a class="brand" href="index.html"><span>G</span>USTO<span class="brand-dot">.</span></a><p>ความอร่อยที่ใช่ ส่งตรงถึงคุณ</p><div><a href="about.html">เกี่ยวกับเรา</a><a href="order.html">วิธีสั่งอาหาร</a><a href="reservation.html">จองโต๊ะ</a><a href="tracking.html">ติดตามคำสั่งซื้อ</a><a href="faq.html">คำถามที่พบบ่อย</a><a href="contact.html">ติดต่อเรา</a></div><small>© 2026 GUSTO Italian Kitchen</small></footer>
+<script src="script.js?v=bank-transfer-qr-20261130"></script>
+</body>
+</html>

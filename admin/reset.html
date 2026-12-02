@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>รีเซ็ต PIN แอดมิน | GUSTO Italian Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css?v=gusto-warm-theme-20261202">
+</head>
+<body>
+<header class="site-header admin-header">
+  <a class="brand" href="../index.html" aria-label="GUSTO หน้าแรก"><span>G</span>USTO<span class="brand-dot">.</span></a>
+  <span class="admin-header-label">รีเซ็ต PIN ผู้ดูแล</span>
+  <a class="text-link" href="index.html">กลับหน้าเข้าสู่ระบบ</a>
+</header>
+<main class="admin-main">
+  <section class="admin-login form-card">
+    <p class="eyebrow">RESET PIN</p>
+    <h1>ตั้ง PIN แอดมินใหม่</h1>
+    <p class="admin-muted">ทำได้จากเครื่องเซิร์ฟเวอร์เท่านั้น ตั้ง PIN ตัวเลข 8-32 หลักและเก็บไว้เป็นความลับ</p>
+    <form id="adminResetForm">
+      <label>PIN ใหม่<input name="pin" type="password" inputmode="numeric" pattern="[0-9]{8,32}" autocomplete="new-password" minlength="8" maxlength="32" required></label>
+      <label>ยืนยัน PIN ใหม่<input name="confirmPin" type="password" inputmode="numeric" pattern="[0-9]{8,32}" autocomplete="new-password" minlength="8" maxlength="32" required></label>
+      <button class="btn primary full" type="submit">บันทึก PIN ใหม่</button>
+    </form>
+    <p class="form-message" id="adminResetMessage" aria-live="polite"></p>
+    <p><a class="text-link" href="index.html">กลับหน้าเข้าสู่ระบบ</a></p>
+  </section>
+</main>
+<footer><a class="brand" href="../index.html"><span>G</span>USTO<span class="brand-dot">.</span></a><p>ระบบจัดการร้าน GUSTO Italian Kitchen</p><small>© 2026 GUSTO Italian Kitchen</small></footer>
+<script src="admin.js?v=admin-pin-20261130-2"></script>
+</body>
+</html>

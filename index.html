@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GUSTO Italian Kitchen เสิร์ฟพิซซ่าอบใหม่ พาสต้า และขนมหวานอิตาเลียน ปรุงสดด้วยวัตถุดิบคุณภาพ">
+  <title>GUSTO Italian Kitchen | อิตาเลียนทำสด อุ่นใจเหมือนบ้าน</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=gusto-warm-theme-20261202">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="GUSTO หน้าแรก"><span>G</span>USTO<span class="brand-dot">.</span></a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="mainNav">☰</button>
+  <nav id="mainNav" aria-label="เมนูหลัก">
+    <a href="index.html">หน้าแรก</a><a href="about.html">เกี่ยวกับเรา</a><a href="menu.html">เมนูอาหาร</a>
+    <a href="popular.html">เมนูยอดนิยม</a><a href="promotion.html">โปรโมชั่น</a><a href="gallery.html">แกลเลอรี</a>
+    <a href="contact.html">ติดต่อเรา</a>
+    <details class="nav-more"><summary>เพิ่มเติม</summary><div class="nav-more-links"><a href="order.html">วิธีสั่งอาหาร</a><a href="cart.html">ตะกร้าสินค้า</a><a href="checkout.html">ชำระเงิน</a><a href="reservation.html">จองโต๊ะ</a><a href="tracking.html">ติดตามคำสั่งซื้อ</a><a href="faq.html">คำถามที่พบบ่อย</a><a href="login.html">สมาชิก</a><a href="admin/index.html">ระบบแอดมิน</a></div></details>
+  </nav>
+  <div class="header-actions">
+    <a class="search-button" href="menu.html#menuSearch" aria-label="ค้นหาเมนู">⌕</a>
+    <a class="cart-button" href="cart.html" aria-label="ตะกร้าสินค้า">ตะกร้า <b id="cartCount">0</b></a>
+    <a class="login-link" href="login.html#register">สมัครสมาชิก/เข้าสู่ระบบ</a>
+  </div>
+</header>
+
+<main>
+  <section class="home-banner" id="home" aria-labelledby="homeTitle">
+    <div class="home-banner-collage" aria-hidden="true">
+      <img src="assets/images/gusto-restaurant.png" alt="" fetchpriority="high">
+      <img src="assets/images/gusto-pizza.png" alt="">
+      <img src="assets/images/gusto-pasta-pan.png" alt="">
+      <img src="assets/images/gusto-pasta-plate.png" alt="">
+    </div>
+    <div class="home-banner-overlay" aria-hidden="true"></div>
+    <div class="home-banner-copy">
+      <p class="home-banner-kicker">CUCINA ITALIANA</p>
+      <h1 class="home-banner-title" id="homeTitle"><span>ITALIAN</span><strong>GUSTO</strong></h1>
+      <p class="home-banner-description">พิซซ่าอบใหม่ พาสต้าเส้นสด และรสชาติที่เราอยากแบ่งปัน ให้ทุกมื้อธรรมดากลายเป็นช่วงเวลาดี ๆ</p>
+      <div class="hero-buttons"><a class="btn primary" href="menu.html">ค้นพบเมนูของเรา</a><a class="btn secondary" href="reservation.html">จองโต๊ะ</a></div>
+    </div>
+  </section>
+
+  <section class="trust-strip" aria-label="ความประทับใจจากลูกค้า">
+    <div><strong>10+ ปี</strong><span>ประสบการณ์ครัวอิตาเลียน</span></div>
+    <div><strong>5,000+</strong><span>ลูกค้าที่แวะมาอิ่มอร่อย</span></div>
+    <div><strong>4.9/5</strong><span>คะแนนรีวิวจากลูกค้า</span></div>
+    <div><strong>99%</strong><span>ความพึงพอใจในทุกมื้อ</span></div>
+  </section>
+
+  <section class="section intro" id="about">
+    <div><p class="eyebrow">BENVENUTI A GUSTO</p><h2>เสน่ห์อิตาลี<br>ในแบบของเรา</h2></div>
+    <p>เราเชื่อว่าอาหารดี ๆ เริ่มจากวัตถุดิบที่ตั้งใจเลือกและเวลาที่ให้กับการปรุง GUSTO นำแรงบันดาลใจจากครัวอิตาเลียนมาสร้างเป็นเมนูที่อบอุ่น เรียบง่าย และเป็นตัวเรา</p>
+  </section>
+
+  <section class="section menu-section" id="menu">
+    <div class="section-heading">
+      <div><p class="eyebrow">FROM OUR KITCHEN</p><h2>เมนูโปรดจากครัว GUSTO</h2><p>พิซซ่าและพาสต้ายอดนิยม ปรุงสดใหม่ทุกวัน</p></div>
+      <div class="section-heading-actions"><a href="menu.html" class="text-link">ดูเมนูทั้งหมด →</a><div class="carousel-controls"><button type="button" data-scroll="left" aria-label="เลื่อนเมนูไปทางซ้าย">←</button><button type="button" data-scroll="right" aria-label="เลื่อนเมนูไปทางขวา">→</button></div></div>
+    </div>
+    <div class="food-grid is-carousel" id="foodGrid" data-food-ids="1,2,3,10" aria-live="polite"></div>
+  </section>
+
+  <section class="section promotion" id="promotion">
+    <div class="promo-card"><div><p class="eyebrow">SPECIAL MOMENTS</p><h2>มื้ออร่อย<br>คุ้มกว่าเดิม</h2><p>เลือกเมนูโปรดของคุณ แล้วรับบริการส่งฟรีเมื่อสั่งครบ ฿500</p><a href="promotion.html" class="btn light">ดูโปรโมชั่น</a></div><img class="promo-image" src="assets/images/pizza-marinara.jpg" alt="พิซซ่ามารินาราอบใหม่จากเตา" loading="lazy" onerror="this.onerror=null;this.src='assets/images/food-placeholder.jpg'"></div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <p class="eyebrow">CUSTOMER REVIEWS</p><h2>เสียงตอบรับจากลูกค้า</h2>
+    <div class="review-grid"><blockquote>“พาสต้าอร่อยมาก ซอสหอมและเส้นพอดี สั่งซ้ำแน่นอน”<b>— ลูกค้า GUSTO</b></blockquote><blockquote>“พิซซ่าอบใหม่ ชีสกำลังดี ส่งถึงบ้านยังอุ่นอยู่เลย”<b>— ลูกค้า GUSTO</b></blockquote><blockquote>“ชอบบรรยากาศและความใส่ใจในทุกรายละเอียด”<b>— ลูกค้า GUSTO</b></blockquote></div>
+  </section>
+
+  <section class="section home-cta">
+    <p class="eyebrow">A TAVOLA!</p><h2>พร้อมแบ่งปันมื้อพิเศษกับเราไหม?</h2>
+    <p>เลือกสั่งเมนูโปรด หรือจองโต๊ะเพื่อมาสัมผัสบรรยากาศที่ GUSTO</p>
+    <div class="hero-buttons"><a class="btn primary" href="menu.html">สั่งอาหารเลย</a><a class="btn secondary" href="reservation.html">จองโต๊ะ</a></div>
+  </section>
+</main>
+
+<footer><a class="brand" href="index.html"><span>G</span>USTO<span class="brand-dot">.</span></a><p>ความอร่อยที่ใช่ ส่งตรงถึงคุณ</p><div><a href="about.html">เกี่ยวกับเรา</a><a href="order.html">วิธีสั่งอาหาร</a><a href="reservation.html">จองโต๊ะ</a><a href="tracking.html">ติดตามคำสั่งซื้อ</a><a href="faq.html">คำถามที่พบบ่อย</a><a href="contact.html">ติดต่อเรา</a></div><small>© 2026 GUSTO Italian Kitchen</small></footer>
+<script src="script.js"></script>
+</body>
+</html>

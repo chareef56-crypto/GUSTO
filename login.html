@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="เข้าสู่ระบบสมาชิก GUSTO Italian Kitchen เพื่อติดตามประวัติการสั่งซื้อ">
+  <title>เข้าสู่ระบบ | GUSTO Italian Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=gusto-warm-theme-20261202">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="GUSTO หน้าแรก"><span>G</span>USTO<span class="brand-dot">.</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="mainNav">☰</button>
+  <nav id="mainNav" aria-label="เมนูหลัก"><a href="index.html">หน้าแรก</a><a href="about.html">เกี่ยวกับเรา</a><a href="menu.html">เมนูอาหาร</a><a href="popular.html">เมนูยอดนิยม</a><a href="promotion.html">โปรโมชั่น</a><a href="gallery.html">แกลเลอรี</a><a href="contact.html">ติดต่อเรา</a><details class="nav-more"><summary>เพิ่มเติม</summary><div class="nav-more-links"><a href="order.html">วิธีสั่งอาหาร</a><a href="cart.html">ตะกร้าสินค้า</a><a href="checkout.html">ชำระเงิน</a><a href="reservation.html">จองโต๊ะ</a><a href="tracking.html">ติดตามคำสั่งซื้อ</a><a href="faq.html">คำถามที่พบบ่อย</a><a href="login.html">สมาชิก</a><a href="admin/index.html">ระบบแอดมิน</a></div></details></nav>
+  <div class="header-actions"><a class="search-button" href="menu.html#menuSearch" aria-label="ค้นหาเมนู">⌕</a><a class="cart-button" href="cart.html" aria-label="ตะกร้าสินค้า">ตะกร้า <b id="cartCount">0</b></a><a class="login-link" href="#register">สมัครสมาชิก/เข้าสู่ระบบ</a></div>
+</header>
+<main>
+  <section class="section account-area" id="accountArea">
+    <div class="form-card account-card" id="login">
+      <p class="eyebrow">BENTORNATO</p><h1>เข้าสู่ระบบ</h1>
+      <form id="loginForm" aria-label="แบบฟอร์มเข้าสู่ระบบ">
+        <label>อีเมล<input name="email" type="email" autocomplete="email" required placeholder="name@example.com"></label>
+        <label>รหัสผ่าน<input name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="อย่างน้อย 8 ตัวอักษร"></label>
+        <button class="btn primary full" type="submit" aria-label="เข้าสู่ระบบ GUSTO">เข้าสู่ระบบ</button><p class="form-message" id="loginMessage" aria-live="polite"></p>
+      </form>
+      <p class="account-reset-prompt"><a class="text-link" href="reset-password.html">ลืมรหัสผ่าน?</a></p>
+      <p class="account-register-prompt" id="register">ยังไม่มีบัญชี? <a class="text-link" href="register.html">สมัครสมาชิก</a></p>
+    </div>
+  </section>
+  <section class="section member-panel" id="memberPanel" hidden aria-labelledby="memberHeading">
+    <div class="member-panel-heading">
+      <div><p class="eyebrow">IL MIO ACCOUNT</p><h1 id="memberHeading">บัญชีของฉัน</h1><p id="memberWelcome"></p></div>
+      <button class="btn secondary" id="logoutButton" type="button">ออกจากระบบ</button>
+    </div>
+    <div class="member-orders">
+      <h2>ประวัติการสั่งซื้อ</h2>
+      <div class="order-history" id="orderHistory" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="index.html"><span>G</span>USTO<span class="brand-dot">.</span></a><p>ความอร่อยที่ใช่ ส่งตรงถึงคุณ</p><div><a href="about.html">เกี่ยวกับเรา</a><a href="order.html">วิธีสั่งอาหาร</a><a href="reservation.html">จองโต๊ะ</a><a href="tracking.html">ติดตามคำสั่งซื้อ</a><a href="faq.html">คำถามที่พบบ่อย</a><a href="contact.html">ติดต่อเรา</a></div><small>© 2026 GUSTO Italian Kitchen</small></footer>
+<script src="script.js?v=password-reset-20261202"></script>
+</body>
+</html>
